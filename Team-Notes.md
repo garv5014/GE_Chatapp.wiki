@@ -1,0 +1,2 @@
+Command for scaffolding run from Chatapp.Shared
+dotnet ef dbcontext scaffold "Host=localhost;Port=5432;Database=chatdb;Username=admin;Password=password!" Npgsql.EntityFrameworkCore.PostgreSQL --project ./ -c ChatDbContext --context-dir ./ -o Entities -f --no-onconfiguring
